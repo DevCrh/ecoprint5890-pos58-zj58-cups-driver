@@ -1,0 +1,110 @@
+*PPD-Adobe: "4.3"
+*% DevCrh Ported driver.
+*%
+*% PPD file for ecoPrint ECO 58mm Series Linux CUPS Printer Driver.
+
+*FormatVersion: "4.3"
+*FileVersion: "2.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "EPTMBATH.PPD"
+*Manufacturer: "EcoPrint"
+*Product: "(ThermalPrinter)"
+*ModelName: "ECO-5890"
+*ShortNickName: "EcoPrint ECO-5890"
+*NickName: "EcoPrint ECO-5890"
+*PSVersion: "(3010.000) 0"
+*LanguageLevel: "3"
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*FileSystem: False
+*Throughput: "1"
+*LandscapeOrientation: Plus90
+*VariablePaperSize: True
+*TTRasterizer: Type42
+*cupsVersion: 1.2
+*cupsManualCopies: True
+*cupsModelNumber: 101
+*cupsFilter: "application/vnd.cups-raster 0 rastertotmir"
+*cupsLanguages: "en"
+
+
+*% Printer option settings
+*OpenGroup: General/General
+
+*% Page size settings.
+*OpenUI *PageSize/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize:RP58x200
+*PageSize RP58x105/Roll paper 58 x 105 mm: "<</PageSize[164.0 298.0]/ImagingBBox null>>setpagedevice"
+*PageSize RP58x200/Roll paper 58 x 200 mm: "<</PageSize[164.0 566.9]/ImagingBBox null>>setpagedevice"
+*PageSize RP58x2000/Roll paper 58 x 2000 mm: "<</PageSize[164.0 5669.3]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageSize
+
+*OpenUI *PageRegion: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion:RP58x200
+*PageRegion RP58x105/Roll paper 58 x 105 mm: "<</PageSize[164.0 298.0]/ImagingBBox null>>setpagedevice"
+*PageRegion RP58x200/Roll paper 58 x 200 mm: "<</PageSize[164.0 566.9]/ImagingBBox null>>setpagedevice"
+*PageRegion RP58x2000/Roll paper 58 x 2000 mm: "<</PageSize[164.0 5669.3]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageRegion
+
+*DefaultImageableArea: RP58x200
+*ImageableArea RP58x105/Roll paper 58 x 105 mm: "0.0 0.0 164.0 298.0"
+*ImageableArea RP58x200/Roll paper 58 x 200 mm: "0.0 0.0 164.0 566.9"
+*ImageableArea RP58x2000/Roll paper 58 x 2000 mm: "0.0 0.0 164.0 5669.3"
+
+*DefaultPaperDimension: RP58x200
+*PaperDimension RP58x105/Roll paper 58 x 105 mm: "164.0 298.0"
+*PaperDimension RP58x200/Roll paper 58 x 200 mm: "164.0 566.9"
+*PaperDimension RP58x2000/Roll paper 58 x 2000 mm: "164.0 5669.3"
+
+*% Custom page size settings.
+*MaxMediaWidth: "164.0"
+*MaxMediaHeight: "5669.3"
+*NonUIOrderDependency: 100 AnySetup *CustomPageSize
+*CustomPageSize True: "pop pop pop <</PageSize [ 5 -2 roll ]/ImagingBBox null>>setpagedevice"
+*ParamCustomPageSize Width: 1 points 72 164.0
+*ParamCustomPageSize Height: 2 points 72 5669.3
+*ParamCustomPageSize WidthOffset:  3 points 0 0
+*ParamCustomPageSize HeightOffset: 4 points 0 0
+*ParamCustomPageSize Orientation:  5 int 0 0
+
+*% Resolution settings.
+*OpenUI *Resolution/Resolution: PickOne
+*OrderDependency: 20 AnySetup *Resolution
+*DefaultResolution: 200x200dpi
+*Resolution 160x72dpi/160 x 72 DPI Grayscale: "<</HWResolution[160 72]/cupsRowCount 8/cupsColorSpace 3/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
+*Resolution 160x160dpi/160 DPI Grayscale: "<</HWResolution[160 160]/cupsRowCount 8/cupsColorSpace 3/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
+*Resolution 180x180dpi/180 DPI Grayscale: "<</HWResolution[180 180]/cupsRowCount 8/cupsColorSpace 3/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
+*Resolution 190x190dpi/190 DPI Grayscale: "<</HWResolution[190 190]/cupsRowCount 8/cupsColorSpace 3/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
+*Resolution 200x200dpi/200 DPI Grayscale: "<</HWResolution[200 200]/cupsRowCount 8/cupsColorSpace 3/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
+*Resolution 230x203dpi/230 DPI Grayscale: "<</HWResolution[230 203]/cupsRowCount 8/cupsColorSpace 3/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
+*CloseUI: *Resolution
+
+*% Horizontal and Vertical motion units.
+*TmxMotionUnitHori: "160"
+*TmxMotionUnitVert: "144"
+
+*% Paper reduction settings.
+*OpenUI *TmxPaperReduction/Paper Reduction: PickOne
+*OrderDependency: 30 AnySetup *TmxPaperReduction
+*DefaultTmxPaperReduction: Bottom
+*TmxPaperReduction Off/None: ""
+*TmxPaperReduction Top/Top: ""
+*TmxPaperReduction Bottom/Bottom: ""
+*TmxPaperReduction Both/Top & Bottom: ""
+*CloseUI: *TmxPaperReduction
+
+*% Cash Drawer settings.
+*OpenUI *TmxDrawer/Cash Drawer: PickOne
+*OrderDependency: 30 AnySetup *TmxDrawer
+*DefaultTmxDrawer: NotUsed
+*TmxDrawer NotUsed/Not used: ""
+*TmxDrawer OpenDrawer1/Open drawer #1: ""
+*TmxDrawer OpenDrawer2/Open drawer #2: ""
+*CloseUI: *TmxDrawer
+
+*CloseGroup: General
+
+*% End

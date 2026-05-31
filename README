@@ -1,0 +1,54 @@
+# DevCrh EcoPrint ECO-5890 CUPS Driver
+
+Driver CUPS para impresoras térmicas ESC/POS de 58 mm, diseñado y probado
+principalmente con una EcoPrint ECO-5890.
+
+Este driver se probo tambien en linux Mint pero tal vez funcione con tu distro si es similar.
+
+Este proyecto nace como una adaptación del driver GPL:
+
+- Epson TM Printer Driver (ESC/POS) for Linux
+- Copyright (C) Seiko Epson Corporation 2019
+
+No es un driver oficial de Epson ni de EcoPrint.
+
+## Contexto
+
+La EcoPrint ECO-5890 parece pertenecer a la familia de impresoras térmicas
+económicas POS-58 / POS-5890 / ZJ-58 / ZJ-5890, vendidas frecuentemente bajo
+distintas marcas o como modelos reetiquetados/OEM.
+
+Este driver no pretende ser universal. Fue creado porque algunos drivers
+genéricos para Linux imprimen incorrectamente en la EcoPrint ECO-5890,
+dejando líneas en blanco entre bandas o generando logos discontinuos con
+aspecto de código de barras.
+
+## Características
+
+- Papel térmico de 58 mm.
+- Salida CUPS raster de 1 bit por pixel.
+- Comandos ESC/POS.
+- Impresión gráfica mediante `ESC *`.
+- Avance vertical controlado mediante `ESC J`.
+- Sin soporte de cortador/guillotina, porque la EcoPrint ECO-5890 probada no lo incluye.
+- Opción de cajón de dinero mediante `ESC p`.
+
+## Compatibilidad esperada
+
+Probado con:
+
+- EcoPrint ECO-5890 USB.
+
+Podría funcionar con impresoras similares:
+
+- POS-5890 / POS-5890C / POS-5890K / POS-5890T.
+- ZJ-58 / ZJ-5890 / ZJ-5890C / ZJ-5890T.
+- Algunas XPrinter XP-58.
+- Otras POS58 ESC/POS de 58 mm.
+
+No hay garantía de compatibilidad con todos los modelos, ya que muchas
+impresoras POS58 comparten comandos básicos pero difieren en avance vertical,
+modo gráfico, resolución real, firmware y tablas de caracteres.
+
+This project is not affiliated with, endorsed by, or supported by Seiko Epson Corporation.
+It is an unofficial GPL-based modification of Epson's TM Series Linux CUPS driver.
