@@ -1,7 +1,8 @@
 # DevCrh EcoPrint ECO-5890 CUPS Driver
 
-Driver CUPS para impresoras térmicas ESC/POS de 58 mm, diseñado y probado
-principalmente con una EcoPrint ECO-5890.
+Driver CUPS para impresoras térmicas ESC/POS de 58 mm, diseñado inicialmente
+para la EcoPrint ECO-5890 y probado también con una Easy Time 5808 portátil
+por USB tipo C.
 
 Este driver se probo tambien en linux Mint pero tal vez funcione con tu distro si es similar.
 
@@ -23,6 +24,11 @@ genéricos para Linux imprimen incorrectamente en la EcoPrint ECO-5890,
 dejando líneas en blanco entre bandas o generando logos discontinuos con
 aspecto de código de barras.
 
+Aunque algunas impresoras portátiles anuncian Bluetooth, este driver fue
+probado usando conexión USB/USB-C. El funcionamiento por Bluetooth dependerá
+de cómo Linux exponga el puerto de impresión y de si CUPS puede enviar datos
+RAW/ESC-POS correctamente.
+
 ## Características
 
 - Papel térmico de 58 mm.
@@ -38,6 +44,7 @@ aspecto de código de barras.
 Probado con:
 
 - EcoPrint ECO-5890 USB.
+- Easy Time 5808 portátil, conectada por cable USB tipo C.
 
 Podría funcionar con impresoras similares:
 
@@ -45,10 +52,31 @@ Podría funcionar con impresoras similares:
 - ZJ-58 / ZJ-5890 / ZJ-5890C / ZJ-5890T.
 - Algunas XPrinter XP-58.
 - Otras POS58 ESC/POS de 58 mm.
+- Algunas impresoras portátiles 58 mm con USB o USB-C.
 
 No hay garantía de compatibilidad con todos los modelos, ya que muchas
 impresoras POS58 comparten comandos básicos pero difieren en avance vertical,
 modo gráfico, resolución real, firmware y tablas de caracteres.
+
+### Nota sobre resolución
+
+Aunque muchas impresoras POS58 se anuncian como 203 dpi, este driver usa una
+resolución lógica asimétrica `203x112dpi`.
+
+La resolución por defecto es 203x112dpi. Este valor fue elegido como punto
+dulce para la EcoPrint ECO-5890 probada. Las variantes 203x96, 203x115 y
+203x120 se incluyen para ajustar proporción entre diferentes firmwares o
+clones POS58 similares
+
+El eje horizontal se mantiene en 203 dpi para conservar buena definición en
+texto, logos y códigos. El eje vertical se calibra a 112 dpi porque el filtro
+imprime en bandas `ESC *` de 8 puntos y controla manualmente el avance del
+papel mediante `ESC J`.
+
+En la EcoPrint ECO-5890 probada, `203x112dpi` fue el punto más estable entre
+legibilidad y proporción visual.
+
+### IMPORTANTE
 
 This project is not affiliated with, endorsed by, or supported by Seiko Epson Corporation.
 It is an unofficial GPL-based modification of Epson's TM Series Linux CUPS driver.

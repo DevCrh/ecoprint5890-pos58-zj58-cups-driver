@@ -35,7 +35,7 @@
 *% Page size settings.
 *OpenUI *PageSize/Media Size: PickOne
 *OrderDependency: 10 AnySetup *PageSize
-*DefaultPageSize:RP58x200
+*DefaultPageSize:RP58x2000
 *PageSize RP58x105/Roll paper 58 x 105 mm: "<</PageSize[164.0 298.0]/ImagingBBox null>>setpagedevice"
 *PageSize RP58x200/Roll paper 58 x 200 mm: "<</PageSize[164.0 566.9]/ImagingBBox null>>setpagedevice"
 *PageSize RP58x2000/Roll paper 58 x 2000 mm: "<</PageSize[164.0 5669.3]/ImagingBBox null>>setpagedevice"
@@ -43,18 +43,18 @@
 
 *OpenUI *PageRegion: PickOne
 *OrderDependency: 10 AnySetup *PageRegion
-*DefaultPageRegion:RP58x200
+*DefaultPageRegion:RP58x2000
 *PageRegion RP58x105/Roll paper 58 x 105 mm: "<</PageSize[164.0 298.0]/ImagingBBox null>>setpagedevice"
 *PageRegion RP58x200/Roll paper 58 x 200 mm: "<</PageSize[164.0 566.9]/ImagingBBox null>>setpagedevice"
 *PageRegion RP58x2000/Roll paper 58 x 2000 mm: "<</PageSize[164.0 5669.3]/ImagingBBox null>>setpagedevice"
 *CloseUI: *PageRegion
 
-*DefaultImageableArea: RP58x200
+*DefaultImageableArea: RP58x2000
 *ImageableArea RP58x105/Roll paper 58 x 105 mm: "0.0 0.0 164.0 298.0"
 *ImageableArea RP58x200/Roll paper 58 x 200 mm: "0.0 0.0 164.0 566.9"
 *ImageableArea RP58x2000/Roll paper 58 x 2000 mm: "0.0 0.0 164.0 5669.3"
 
-*DefaultPaperDimension: RP58x200
+*DefaultPaperDimension: RP58x2000
 *PaperDimension RP58x105/Roll paper 58 x 105 mm: "164.0 298.0"
 *PaperDimension RP58x200/Roll paper 58 x 200 mm: "164.0 566.9"
 *PaperDimension RP58x2000/Roll paper 58 x 2000 mm: "164.0 5669.3"
@@ -73,13 +73,12 @@
 *% Resolution settings.
 *OpenUI *Resolution/Resolution: PickOne
 *OrderDependency: 20 AnySetup *Resolution
-*DefaultResolution: 200x200dpi
-*Resolution 160x72dpi/160 x 72 DPI Grayscale: "<</HWResolution[160 72]/cupsRowCount 8/cupsColorSpace 3/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
-*Resolution 160x160dpi/160 DPI Grayscale: "<</HWResolution[160 160]/cupsRowCount 8/cupsColorSpace 3/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
-*Resolution 180x180dpi/180 DPI Grayscale: "<</HWResolution[180 180]/cupsRowCount 8/cupsColorSpace 3/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
-*Resolution 190x190dpi/190 DPI Grayscale: "<</HWResolution[190 190]/cupsRowCount 8/cupsColorSpace 3/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
-*Resolution 200x200dpi/200 DPI Grayscale: "<</HWResolution[200 200]/cupsRowCount 8/cupsColorSpace 3/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
-*Resolution 230x203dpi/230 DPI Grayscale: "<</HWResolution[230 203]/cupsRowCount 8/cupsColorSpace 3/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
+*DefaultResolution: 203x112dpi
+*Resolution 203x72dpi/203 x 72 dpi: "<</HWResolution[203 72]/cupsRowCount 8/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
+*Resolution 203x96dpi/203 x 96 dpi: "<</HWResolution[203 96]/cupsRowCount 8/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
+*Resolution 203x112dpi/203 x 112 dpi: "<</HWResolution[203 112]/cupsRowCount 8/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
+*Resolution 203x115dpi/203 x 115 dpi: "<</HWResolution[203 115]/cupsRowCount 8/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
+*Resolution 203x120dpi/203 x 120 dpi: "<</HWResolution[203 120]/cupsRowCount 8/cupsBitsPerColor 1/cupsBitsPerPixel 1>>setpagedevice"
 *CloseUI: *Resolution
 
 *% Horizontal and Vertical motion units.
